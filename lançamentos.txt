@@ -1,0 +1,1 @@
+=ARRAY_CONSTRAIN(SORT(FILTER('Respostas ao formulário 1'!A2:E; 'Respostas ao formulário 1'!D2:D <> ""); 1; FALSO); 10; 5)

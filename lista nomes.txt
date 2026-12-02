@@ -1,0 +1,1 @@
+=UNIQUE(FILTER('Respostas ao formulário 1'!D2:D; 'Respostas ao formulário 1'!D2:D <> ""))
